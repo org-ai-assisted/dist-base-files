@@ -1,3 +1,9 @@
+dist-base-files (3:16.7-1) unstable; urgency=medium
+
+  * New upstream version (local package).
+
+ -- Patrick Schleizer <adrelanos@whonix.org>  Fri, 04 Dec 2026 11:42:53 +0000
+
 dist-base-files (3:16.6-1) unstable; urgency=medium
 
   * New upstream version (local package).
